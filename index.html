@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#181815">
+<title>Naša kuća · Šetnja</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="stil.css">
+<script src="setnja.js" defer></script>
+</head>
+<body>
+<div id="wash" aria-hidden="true"></div>
+<main id="viewer" aria-label="Šetnja kućom">
+<div id="frame">
+ <div id="pictures"><img alt="" draggable="false"><img alt="" draggable="false"></div>
+ <div id="points"></div>
+</div>
+<header><button id="grid" class="glass pill" aria-label="Svi kadrovi" title="Svi kadrovi"><i data-icon="grid"></i><span>Svi kadrovi</span></button>
+ <div class="topright">
+ <button id="cad" class="glass pill" aria-pressed="false" title="Usporedi sa SketchUpom (S)"><i data-icon="cube"></i><span>SketchUp</span></button>
+ <button id="full" class="glass circle" aria-label="Cijeli zaslon" title="Cijeli zaslon (F)"><i data-icon="full"></i></button>
+ </div>
+</header>
+<footer>
+ <div id="heading" aria-live="polite"><div class="over"><span id="floor"></span><b></b><span id="count"></span></div><h1 id="room"></h1></div>
+ <nav id="controls" class="glass" aria-label="Kretanje">
+  <button id="prev" title="Prethodni kadar (←)" aria-label="Prethodni kadar"><i data-icon="left"></i></button>
+  <button id="play" title="Pokreni šetnju (razmaknica)" aria-label="Pokreni šetnju"><i data-icon="play"></i></button>
+  <button id="next" title="Sljedeći kadar (→)" aria-label="Sljedeći kadar"><i data-icon="right"></i></button>
+ </nav>
+ <button id="map" class="glass" aria-label="Otvori kartu" title="Otvori kartu (M)"></button>
+</footer>
+<div id="progress"></div><div id="status" role="status" hidden></div>
+</main>
+<dialog id="materials" aria-labelledby="materialname">
+ <div class="bar"><h2 id="materialname"></h2><button class="close" aria-label="Zatvori"><i data-icon="x"></i></button></div>
+ <div id="samples"></div>
+ <div id="actions"><button id="compare"><i data-icon="eye"></i>Drži za izvornik</button><button id="apply">Gotovo</button></div>
+</dialog>
+<dialog id="catalog" aria-labelledby="catname">
+ <div class="bar"><h2 id="catname">Svi kadrovi</h2><button class="close" aria-label="Zatvori"><i data-icon="x"></i></button></div>
+ <div id="filters"></div><div id="tiles"></div>
+</dialog>
+<dialog id="atlas" aria-labelledby="mapname">
+ <div class="bar"><h2 id="mapname">Karta kuće</h2><button class="close" aria-label="Zatvori"><i data-icon="x"></i></button></div>
+ <div id="zones"></div><div class="mapbody"><div id="plan"></div><div id="places"></div></div>
+</dialog>
+</body></html>
